@@ -24,7 +24,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    # Two collection attempts (~5 min each) plus the 10-minute pause between them.
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
 
@@ -50,7 +51,17 @@ jobs:
           OVH_APPLICATION_SECRET: ${{ secrets.OVH_APPLICATION_SECRET }}
           OVH_CONSUMER_KEY: ${{ secrets.OVH_CONSUMER_KEY }}
           ALLOW_COVERAGE_DROP: ${{ inputs.allow_coverage_drop }}
-        run: npm run data
+        # One automatic retry. Most failures so far were a provider's API
+        # having a bad few minutes (GCP timeout, OVH 500, Azure 429), and a
+        # plain rerun fixed every one. A real problem (bad data, a coverage
+        # regression) fails both attempts and still stops the run. The pipeline
+        # validates before writing data/normalized, so a failed attempt leaves
+        # nothing behind for the retry to trip over.
+        run: |
+          if npm run data; then exit 0; fi
+          echo "::warning::Price collection failed; retrying once in 10 minutes in case the provider error was transient."
+          sleep 600
+          npm run data
 
       # Fold today's snapshot into data/history/ BEFORE committing, so the same
       # commit carries prices and their history. Incremental append: no git
@@ -96,7 +107,18 @@ jobs:
           # Summarise what moved so the commit log reads as a changelog.
           SUMMARY=$(git diff --staged --stat -- data/normalized | tail -1)
           git commit -m "data: refresh prices ($(date -u +%Y-%m-%d))" -m "$SUMMARY"
-          git push
+          # Retry the push: GitHub has refused it during its own incidents, and
+          # a commit landing on main mid-run needs a rebase first. The bot only
+          # touches data/, so the rebase is clean unless data/ changed upstream,
+          # in which case the run fails as it should.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "::warning::Push attempt $attempt failed; rebasing and retrying in 60 s."
+            sleep 60
+            git pull --rebase origin main
+          done
+          echo "::error::Push failed after 3 attempts."
+          exit 1
 
       # No deploy step needed: Cloudflare Pages (or Netlify) git integration
       # rebuilds on this push. If you'd rather deploy from CI than give the host
