@@ -33,7 +33,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 13.0745402,
+      "value": 13.646835,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -118,7 +118,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.0111401,
+      "value": 0.012155,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -152,7 +152,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 7.7207625,
+      "value": 8.77846,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -203,7 +203,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 4.2507735,
+      "value": 3.82569615,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -390,7 +390,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.8121325,
+      "value": 0.79033,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -577,7 +577,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.48144,
+      "value": 0.541365,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -764,7 +764,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.3719583,
+      "value": 0.4303193,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -891,7 +891,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 13.0745402,
+      "value": 13.646835,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -976,7 +976,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.0111401,
+      "value": 0.012155,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1010,7 +1010,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 7.7207625,
+      "value": 8.77846,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1061,7 +1061,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 4.2507735,
+      "value": 3.82569615,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1248,7 +1248,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.8121325,
+      "value": 0.79033,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1435,7 +1435,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.48144,
+      "value": 0.541365,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1622,7 +1622,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.3719583,
+      "value": 0.4303193,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1749,7 +1749,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 13.0745402,
+      "value": 13.646835,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1834,7 +1834,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.0111401,
+      "value": 0.012155,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1868,7 +1868,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 7.7207625,
+      "value": 8.77846,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -1919,7 +1919,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 4.2507735,
+      "value": 3.82569615,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2106,7 +2106,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.8121325,
+      "value": 0.79033,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2293,7 +2293,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.48144,
+      "value": 0.541365,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2480,7 +2480,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.3719583,
+      "value": 0.4303193,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2607,7 +2607,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 38.45453,
+      "value": 40.13775,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2692,7 +2692,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 0.032765,
+      "value": 0.03575,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2726,7 +2726,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 22.708125,
+      "value": 25.819,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2777,7 +2777,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 12.502275,
+      "value": 11.2520475,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -2964,7 +2964,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 2.388625,
+      "value": 2.3245,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -3151,7 +3151,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 1.416,
+      "value": 1.59225,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
@@ -3338,7 +3338,7 @@
      },
      {
       "model": "PAY_AS_YOU_GO",
-      "value": 1.093995,
+      "value": 1.265645,
       "rangeMin": 10240,
       "rangeMax": 999999999999999
      }
