@@ -24765,5 +24765,13 @@
   "region": "eu-central",
   "sku": "vhf-4c-16gb",
   "monthly": 96
+ },
+ {
+  "date": "2026-12-08",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "us-east",
+  "sku": "vhp-8c-16gb-amd",
+  "monthly": 96
  }
 ]
