@@ -962,7 +962,6 @@
     "sao",
     "mel",
     "bom",
-    "jnb",
     "tlv",
     "blr",
     "del",
@@ -1094,6 +1093,7 @@
    "invoice_type": "monthly",
    "type": "vhf",
    "locations": [
+    "ewr",
     "sea",
     "lhr",
     "sjc",
@@ -1105,6 +1105,7 @@
     "mad",
     "icn",
     "mia",
+    "sto",
     "mex",
     "bom",
     "blr",
@@ -1189,7 +1190,6 @@
     "nrt",
     "waw",
     "mad",
-    "mxp",
     "icn",
     "mia",
     "sgp",
@@ -1544,9 +1544,7 @@
    "invoice_type": "monthly",
    "type": "vhp",
    "locations": [
-    "ewr",
     "ord",
-    "dfw",
     "sea",
     "lax",
     "ams",
@@ -1605,7 +1603,6 @@
    "type": "vhp",
    "locations": [
     "ord",
-    "dfw",
     "sea",
     "lax",
     "ams",
@@ -1684,6 +1681,7 @@
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -1700,7 +1698,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 9,
+     "hourly_cost": 0.012,
+     "monthly_cost_preemptible": 9,
+     "hourly_cost_preemptible": 0.012
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -2193,7 +2198,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2259,7 +2265,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2325,7 +2332,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2390,7 +2398,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2455,7 +2464,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2520,7 +2530,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2585,7 +2596,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2650,7 +2662,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2715,7 +2728,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2781,7 +2795,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2846,7 +2861,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2911,7 +2927,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -2976,7 +2993,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3041,7 +3059,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3106,7 +3125,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3171,7 +3191,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3223,7 +3244,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -3234,21 +3254,15 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 480,
-     "hourly_cost": 0.658,
-     "monthly_cost_preemptible": 480,
-     "hourly_cost_preemptible": 0.658
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -3299,7 +3313,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3351,7 +3366,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -3362,21 +3376,15 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 720,
-     "hourly_cost": 0.986,
-     "monthly_cost_preemptible": 720,
-     "hourly_cost_preemptible": 0.986
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -3427,7 +3435,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3492,7 +3501,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3557,7 +3567,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3622,7 +3633,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3681,7 +3693,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3726,7 +3739,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -3737,21 +3749,15 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 540,
-     "hourly_cost": 0.74,
-     "monthly_cost_preemptible": 540,
-     "hourly_cost_preemptible": 0.74
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -3792,7 +3798,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3849,7 +3856,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3904,7 +3912,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -3929,6 +3938,7 @@
    "invoice_type": "monthly",
    "type": "voc",
    "locations": [
+    "ewr",
     "ord",
     "dfw",
     "lax",
@@ -3949,7 +3959,9 @@
     "jnb",
     "tlv",
     "blr",
-    "cmh"
+    "itm",
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4006,7 +4018,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4070,7 +4083,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4122,7 +4136,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4132,21 +4145,15 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 960,
-     "hourly_cost": 1.315,
-     "monthly_cost_preemptible": 960,
-     "hourly_cost_preemptible": 1.315
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -4196,7 +4203,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4228,13 +4236,13 @@
    "invoice_type": "monthly",
    "type": "voc",
    "locations": [
+    "ewr",
     "ord",
     "dfw",
     "ams",
     "lhr",
     "waw",
     "icn",
-    "mex",
     "mel",
     "hnl",
     "bom",
@@ -4287,7 +4295,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4339,7 +4348,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4396,7 +4406,8 @@
     "scl",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4493,7 +4504,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4545,7 +4557,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4555,21 +4566,15 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 1177.5,
-     "hourly_cost": 1.613,
-     "monthly_cost_preemptible": 1177.5,
-     "hourly_cost_preemptible": 1.613
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -4610,7 +4615,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4666,7 +4672,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4725,7 +4732,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4770,7 +4778,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4780,21 +4787,15 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 1500,
-     "hourly_cost": 2.055,
-     "monthly_cost_preemptible": 1500,
-     "hourly_cost_preemptible": 2.055
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -4832,7 +4833,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4842,21 +4842,15 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 1500,
-     "hourly_cost": 2.055,
-     "monthly_cost_preemptible": 1500,
-     "hourly_cost_preemptible": 2.055
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -4897,7 +4891,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -4942,7 +4937,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4952,21 +4946,15 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 1860,
-     "hourly_cost": 2.548,
-     "monthly_cost_preemptible": 1860,
-     "hourly_cost_preemptible": 2.548
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -5011,7 +4999,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -5063,7 +5052,8 @@
     "del",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -5100,6 +5090,7 @@
     "yto",
     "waw",
     "icn",
+    "mia",
     "sto",
     "mex",
     "mel",
@@ -5109,7 +5100,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -5134,6 +5126,7 @@
    "invoice_type": "monthly",
    "type": "voc",
    "locations": [
+    "ewr",
     "ord",
     "dfw",
     "lax",
@@ -5143,6 +5136,7 @@
     "yto",
     "waw",
     "icn",
+    "mia",
     "sto",
     "mel",
     "bom",
@@ -5151,7 +5145,8 @@
     "blr",
     "itm",
     "man",
-    "cmh"
+    "cmh",
+    "mci"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_storage",
@@ -5293,7 +5288,8 @@
    "invoice_type": "hourly",
    "type": "vdm",
    "locations": [
-    "lax"
+    "lax",
+    "lhr"
    ],
    "cpu_vendor": "Intel",
    "storage_type": "local_storage",
@@ -5488,6 +5484,41 @@
    "gpu_brand": "AMD"
   },
   {
+   "id": "vx1-c-2c-4g",
+   "vcpu_count": 2,
+   "ram": 4096,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 5120,
+   "monthly_cost": 29.2,
+   "hourly_cost": 0.04,
+   "monthly_cost_preemptible": 29.2,
+   "hourly_cost_preemptible": 0.04,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "syd",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-2c-8g",
    "vcpu_count": 2,
    "ram": 8192,
@@ -5530,6 +5561,41 @@
    "disk_type": "VX",
    "disk_count": 1,
    "bandwidth": 5120,
+   "monthly_cost": 58.4,
+   "hourly_cost": 0.08,
+   "monthly_cost_preemptible": 58.4,
+   "hourly_cost_preemptible": 0.08,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "syd",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-4c-8g",
+   "vcpu_count": 4,
+   "ram": 8192,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 6144,
    "monthly_cost": 58.4,
    "hourly_cost": 0.08,
    "monthly_cost_preemptible": 58.4,
@@ -5628,6 +5694,41 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-8c-16g",
+   "vcpu_count": 8,
+   "ram": 16384,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 7168,
+   "monthly_cost": 116.8,
+   "hourly_cost": 0.16,
+   "monthly_cost_preemptible": 116.8,
+   "hourly_cost_preemptible": 0.16,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "syd",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-8c-32g",
    "vcpu_count": 8,
    "ram": 32768,
@@ -5670,6 +5771,41 @@
    "disk_type": "VX",
    "disk_count": 1,
    "bandwidth": 7168,
+   "monthly_cost": 233.6,
+   "hourly_cost": 0.32,
+   "monthly_cost_preemptible": 233.6,
+   "hourly_cost_preemptible": 0.32,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "syd",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-16c-32g",
+   "vcpu_count": 16,
+   "ram": 32768,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 8192,
    "monthly_cost": 233.6,
    "hourly_cost": 0.32,
    "monthly_cost_preemptible": 233.6,
@@ -5768,6 +5904,41 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-32c-64g",
+   "vcpu_count": 32,
+   "ram": 65536,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 9216,
+   "monthly_cost": 467.2,
+   "hourly_cost": 0.64,
+   "monthly_cost_preemptible": 467.2,
+   "hourly_cost_preemptible": 0.64,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "syd",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-32c-128g",
    "vcpu_count": 32,
    "ram": 131072,
@@ -5826,6 +5997,38 @@
     "syd",
     "nrt",
     "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-48c-96g",
+   "vcpu_count": 48,
+   "ram": 98304,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 9216,
+   "monthly_cost": 700.8,
+   "hourly_cost": 0.96,
+   "monthly_cost_preemptible": 700.8,
+   "hourly_cost_preemptible": 0.96,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "nrt"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "block_storage",
@@ -5900,6 +6103,37 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-64c-128g",
+   "vcpu_count": 64,
+   "ram": 131072,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 934.4,
+   "hourly_cost": 1.28,
+   "monthly_cost_preemptible": 934.4,
+   "hourly_cost_preemptible": 1.28,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "atl",
+    "ams",
+    "nrt"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 16,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-64c-256g",
    "vcpu_count": 64,
    "ram": 262144,
@@ -5960,6 +6194,35 @@
    "link_type": "dedicated"
   },
   {
+   "id": "vx1-c-96c-192g",
+   "vcpu_count": 96,
+   "ram": 196608,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 1401.6,
+   "hourly_cost": 1.92,
+   "monthly_cost_preemptible": 1401.6,
+   "hourly_cost_preemptible": 1.92,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "atl",
+    "ams"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 25,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-96c-384g",
    "vcpu_count": 96,
    "ram": 393216,
@@ -6013,6 +6276,35 @@
    "link_type": "dedicated"
   },
   {
+   "id": "vx1-c-192c-384g",
+   "vcpu_count": 192,
+   "ram": 393216,
+   "disk": 1,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 2803.2,
+   "hourly_cost": 3.84,
+   "monthly_cost_preemptible": 2803.2,
+   "hourly_cost_preemptible": 3.84,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "atl"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 50,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-192c-768g",
    "vcpu_count": 192,
    "ram": 786432,
@@ -6027,7 +6319,8 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ord"
+    "ord",
+    "atl"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "block_storage",
@@ -6063,6 +6356,44 @@
    "gpu_brand": "none",
    "link_speed": 50,
    "link_type": "dedicated"
+  },
+  {
+   "id": "vx1-c-2c-4g-120s",
+   "vcpu_count": 2,
+   "ram": 4096,
+   "disk": 120,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 5120,
+   "monthly_cost": 41.2,
+   "hourly_cost": 0.056,
+   "monthly_cost_preemptible": 41.2,
+   "hourly_cost_preemptible": 0.056,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "fra",
+    "sjc",
+    "syd",
+    "cdg",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
   },
   {
    "id": "vx1-g-2c-8g-120s",
@@ -6114,6 +6445,44 @@
    "hourly_cost": 0.096,
    "monthly_cost_preemptible": 70.08,
    "hourly_cost_preemptible": 0.096,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "ams",
+    "lhr",
+    "fra",
+    "sjc",
+    "syd",
+    "cdg",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-4c-8g-240s",
+   "vcpu_count": 4,
+   "ram": 8192,
+   "disk": 240,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 6144,
+   "monthly_cost": 82.4,
+   "hourly_cost": 0.113,
+   "monthly_cost_preemptible": 82.4,
+   "hourly_cost_preemptible": 0.113,
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
@@ -6217,6 +6586,43 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-8c-16g-480s",
+   "vcpu_count": 8,
+   "ram": 16384,
+   "disk": 480,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 7168,
+   "monthly_cost": 164.8,
+   "hourly_cost": 0.226,
+   "monthly_cost_preemptible": 164.8,
+   "hourly_cost_preemptible": 0.226,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "lhr",
+    "fra",
+    "sjc",
+    "syd",
+    "cdg",
+    "nrt",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-8c-32g-480s",
    "vcpu_count": 8,
    "ram": 32768,
@@ -6291,6 +6697,42 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-16c-32g-960s",
+   "vcpu_count": 16,
+   "ram": 32768,
+   "disk": 960,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 8192,
+   "monthly_cost": 329.6,
+   "hourly_cost": 0.452,
+   "monthly_cost_preemptible": 329.6,
+   "hourly_cost_preemptible": 0.452,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ewr",
+    "ord",
+    "sea",
+    "atl",
+    "lhr",
+    "fra",
+    "sjc",
+    "syd",
+    "cdg",
+    "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-16c-64g-960s",
    "vcpu_count": 16,
    "ram": 65536,
@@ -6305,7 +6747,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea",
     "atl",
@@ -6341,7 +6782,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea",
     "atl",
@@ -6351,6 +6791,36 @@
     "syd",
     "cdg",
     "mxp"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-32c-64g-1920s",
+   "vcpu_count": 32,
+   "ram": 65536,
+   "disk": 1920,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 9216,
+   "monthly_cost": 659.2,
+   "hourly_cost": 0.903,
+   "monthly_cost_preemptible": 659.2,
+   "hourly_cost_preemptible": 0.903,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ord",
+    "sea",
+    "atl",
+    "fra"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -6379,7 +6849,6 @@
    "locations": [
     "ord",
     "sea",
-    "atl",
     "fra"
    ],
    "cpu_vendor": "AMD",
@@ -6409,8 +6878,35 @@
    "locations": [
     "ord",
     "sea",
-    "atl",
     "fra"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 15,
+   "link_type": "shared"
+  },
+  {
+   "id": "vx1-c-48c-96g-2880s",
+   "vcpu_count": 48,
+   "ram": 98304,
+   "disk": 2880,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 9216,
+   "monthly_cost": 988.8,
+   "hourly_cost": 1.35452,
+   "monthly_cost_preemptible": 988.8,
+   "hourly_cost_preemptible": 1.35452,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ord",
+    "sea"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -6479,6 +6975,33 @@
    "link_type": "shared"
   },
   {
+   "id": "vx1-c-64c-128g-3840s",
+   "vcpu_count": 64,
+   "ram": 131072,
+   "disk": 3840,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 1318.4,
+   "hourly_cost": 1.806,
+   "monthly_cost_preemptible": 1318.4,
+   "hourly_cost_preemptible": 1.806,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [
+    "ord"
+   ],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 16,
+   "link_type": "shared"
+  },
+  {
    "id": "vx1-g-64c-256g-3840s",
    "vcpu_count": 64,
    "ram": 262144,
@@ -6531,6 +7054,31 @@
    "gpu_brand": "none",
    "link_speed": 16,
    "link_type": "dedicated"
+  },
+  {
+   "id": "vx1-c-96c-192g-5760s",
+   "vcpu_count": 96,
+   "ram": 196608,
+   "disk": 5760,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 1977.6,
+   "hourly_cost": 2.709,
+   "monthly_cost_preemptible": 1977.6,
+   "hourly_cost_preemptible": 2.709,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 25,
+   "link_type": "shared"
   },
   {
    "id": "vx1-g-96c-384g-5760s",
@@ -6606,6 +7154,31 @@
    "gpu_brand": "none",
    "link_speed": 50,
    "link_type": "dedicated"
+  },
+  {
+   "id": "vx1-c-192c-384g-11520s",
+   "vcpu_count": 192,
+   "ram": 393216,
+   "disk": 11520,
+   "disk_type": "VX",
+   "disk_count": 1,
+   "bandwidth": 10240,
+   "monthly_cost": 3955.2,
+   "hourly_cost": 5.418,
+   "monthly_cost_preemptible": 3955.2,
+   "hourly_cost_preemptible": 5.418,
+   "invoice_type": "hourly",
+   "type": "vx1",
+   "locations": [],
+   "cpu_vendor": "AMD",
+   "storage_type": "local_and_block_storage",
+   "vcpu_type": "thread",
+   "deploy_ondemand": true,
+   "deploy_preemptible": false,
+   "location_cost": {},
+   "gpu_brand": "none",
+   "link_speed": 50,
+   "link_type": "shared"
   },
   {
    "id": "vx1-g-192c-768g-11520s",
@@ -6686,7 +7259,7 @@
   }
  ],
  "meta": {
-  "total": 140,
+  "total": 158,
   "links": {
    "next": "",
    "prev": ""

@@ -116,6 +116,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -150,6 +152,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -251,6 +255,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -285,6 +291,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -512,6 +520,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -672,6 +682,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -857,6 +869,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -933,6 +947,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1207,7 +1223,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized",
@@ -1360,7 +1377,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized 2x SSD",
@@ -1390,6 +1408,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1533,6 +1553,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1690,7 +1712,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU Intensive 5x SSD",
@@ -1759,7 +1782,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose",
@@ -1789,6 +1813,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1904,7 +1930,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 2x SSD",
@@ -2348,7 +2375,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized",
@@ -2375,7 +2403,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized",
@@ -2528,7 +2557,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 6.5x SSD",
@@ -2747,7 +2777,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized 2x SSD",
@@ -2819,6 +2850,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -2992,7 +3025,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 3x SSD",
@@ -3110,6 +3144,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3228,6 +3263,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -3260,6 +3297,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3343,6 +3381,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3491,7 +3530,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU Intensive 5x SSD",
@@ -3518,7 +3558,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose",
@@ -3632,6 +3673,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -3729,7 +3772,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized",
@@ -3756,7 +3800,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 6x SSD",
@@ -3826,6 +3871,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3866,7 +3912,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 2x SSD",
@@ -3894,6 +3941,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3959,6 +4007,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4174,6 +4223,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4215,6 +4265,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4279,7 +4330,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized 1.5x SSD",
@@ -4307,6 +4359,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4380,7 +4433,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized",
@@ -4407,7 +4461,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized",
@@ -4560,7 +4615,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 6.5x SSD",
@@ -4588,6 +4644,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4653,6 +4710,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4694,6 +4752,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4734,7 +4793,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized 2x SSD",
@@ -4764,6 +4824,8 @@
     "lon1",
     "mkc1",
     "nyc1",
+    "nyc3",
+    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -4819,7 +4881,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 3x SSD",
@@ -4847,6 +4910,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4912,6 +4976,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4977,6 +5042,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5041,7 +5107,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU Intensive 5x SSD",
@@ -5068,7 +5135,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose",
@@ -5119,7 +5187,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized",
@@ -5146,7 +5215,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 6x SSD",
@@ -5174,6 +5244,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5215,6 +5286,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5256,6 +5328,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5296,7 +5369,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 2x SSD",
@@ -5372,6 +5446,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5413,6 +5488,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5478,6 +5554,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5542,7 +5619,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized 1.5x SSD",
@@ -5569,7 +5647,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized",
@@ -5596,7 +5675,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized",
@@ -5623,7 +5703,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 6.5x SSD",
@@ -5651,6 +5732,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5692,6 +5774,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5757,6 +5840,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5797,7 +5881,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized 2x SSD",
@@ -5848,7 +5933,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 3x SSD",
@@ -5873,7 +5959,6 @@
    "price_hourly": 0.58142,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -5914,7 +5999,6 @@
    "price_hourly": 0.58417,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -5979,7 +6063,6 @@
    "price_hourly": 0.58828,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6070,7 +6153,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU Intensive 5x SSD",
@@ -6097,7 +6181,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose",
@@ -6148,7 +6233,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized",
@@ -6175,7 +6261,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized 6x SSD",
@@ -6200,7 +6287,6 @@
    "price_hourly": 0.71074,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6241,7 +6327,6 @@
    "price_hourly": 0.71348,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6282,7 +6367,6 @@
    "price_hourly": 0.71759,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6325,7 +6409,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 2x SSD",
@@ -6428,7 +6513,6 @@
    "price_hourly": 0.84005,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6469,7 +6553,6 @@
    "price_hourly": 0.8428,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6510,7 +6593,6 @@
    "price_hourly": 0.84691,
    "regions": [
     "atl1",
-    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6601,7 +6683,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Storage-Optimized 1.5x SSD",
@@ -6628,7 +6711,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "Memory-Optimized",
@@ -6655,7 +6739,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized",
@@ -6683,6 +6768,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6724,6 +6810,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6764,7 +6851,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "General Purpose 6.5x SSD",
@@ -6792,6 +6880,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6856,7 +6945,8 @@
     "blr1",
     "lon1",
     "nyc1",
-    "sfo2"
+    "sfo2",
+    "sgp1"
    ],
    "available": true,
    "description": "CPU-Optimized 2x SSD",
