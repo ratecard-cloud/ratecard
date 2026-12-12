@@ -25069,5 +25069,37 @@
   "region": "eu-central",
   "sku": "voc-g-16c-64gb-320s-amd",
   "monthly": 480
+ },
+ {
+  "date": "2026-12-12",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-c-16c-32gb-300s-amd",
+  "monthly": 320
+ },
+ {
+  "date": "2026-12-12",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-c-16c-32gb-500s-amd",
+  "monthly": 360
+ },
+ {
+  "date": "2026-12-12",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-g-16c-64gb-320s-amd",
+  "monthly": 480
+ },
+ {
+  "date": "2026-12-12",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "us-east",
+  "sku": "vhp-8c-16gb-amd",
+  "monthly": 96
  }
 ]
