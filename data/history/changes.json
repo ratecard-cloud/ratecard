@@ -25317,5 +25317,85 @@
   "region": "us-west",
   "sku": "gd-8vcpu-32gb-intel",
   "monthly": 317
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-32gb-30gb",
+  "monthly": 432.58
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-32gb-50gb",
+  "monthly": 434.62
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-32gb-80gb",
+  "monthly": 437.68
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-64gb-30gb",
+  "monthly": 528.79
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-64gb-50gb",
+  "monthly": 530.83
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "g5-16vcpu-64gb-80gb",
+  "monthly": 533.89
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-2vcpu-4gb",
+  "monthly": 24
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-4vcpu-8gb",
+  "monthly": 48
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-8vcpu-16gb",
+  "monthly": 96
+ },
+ {
+  "date": "2026-12-14",
+  "type": "sku_removed",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "vc2-16c-64gb",
+  "monthly": 320
  }
 ]

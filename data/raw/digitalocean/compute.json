@@ -17,6 +17,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -51,6 +52,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -117,7 +119,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -153,7 +154,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -190,6 +190,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -256,7 +257,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -292,7 +292,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -371,6 +370,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -521,7 +521,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -683,7 +682,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -720,6 +718,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -870,7 +869,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -948,7 +946,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1409,7 +1406,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1446,6 +1442,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -1554,7 +1551,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -1814,7 +1810,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -2854,7 +2849,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -2891,6 +2885,7 @@
     "nyc2",
     "nyc3",
     "sfo2",
+    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -3150,6 +3145,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3269,7 +3265,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -3302,6 +3297,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3385,6 +3381,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3678,7 +3675,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -3876,6 +3872,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -3945,6 +3942,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4011,6 +4009,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4228,6 +4227,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4269,6 +4269,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4363,6 +4364,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4647,6 +4649,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4713,6 +4716,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4754,6 +4758,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4826,7 +4831,6 @@
     "mkc1",
     "nyc1",
     "nyc3",
-    "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
@@ -4912,6 +4916,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4978,6 +4983,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5044,6 +5050,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5247,6 +5254,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5288,6 +5296,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5329,6 +5338,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5448,6 +5458,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5489,6 +5500,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5555,6 +5567,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5733,6 +5746,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5774,6 +5788,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5840,6 +5855,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5961,7 +5977,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6001,7 +6018,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6066,7 +6084,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6293,7 +6312,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6333,7 +6353,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6373,7 +6394,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6521,7 +6543,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6561,7 +6584,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6601,7 +6625,8 @@
     "atl1",
     "mem1",
     "mkc1",
-    "nyc2"
+    "nyc2",
+    "sfo3"
    ],
    "available": true,
    "description": "v5 General Purpose",
@@ -6776,6 +6801,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6817,6 +6843,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6886,6 +6913,7 @@
     "mem1",
     "mkc1",
     "nyc2",
+    "ric1",
     "sfo3"
    ],
    "available": true,
