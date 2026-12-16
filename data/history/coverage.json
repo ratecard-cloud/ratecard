@@ -536,7 +536,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 18
+      "count": 12
     }
   ],
   "compute digitalocean/us-east": [
@@ -590,7 +590,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 63
+      "count": 39
     }
   ],
   "compute digitalocean/us-west": [
@@ -1562,7 +1562,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 25
+      "count": 24
     }
   ],
   "compute vultr/eu-central": [
@@ -1670,7 +1670,7 @@
     },
     {
       "date": "2026-12-16",
-      "count": 25
+      "count": 24
     }
   ],
   "compute vultr/us-west": [
