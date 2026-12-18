@@ -3623,6 +3623,798 @@
       }
      }
     }
+   },
+   {
+    "planCode": "b4-16.consumption",
+    "invoiceName": "b4-16",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 1000,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 4,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 16
+      },
+      "name": "b4-16",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "b4-32.consumption",
+    "invoiceName": "b4-32",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 2000,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 8,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 32
+      },
+      "name": "b4-32",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "b4-64.consumption",
+    "invoiceName": "b4-64",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 16,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 64
+      },
+      "name": "b4-64",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "b4-8.consumption",
+    "invoiceName": "b4-8",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 500,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 2,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 8
+      },
+      "name": "b4-8",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "c4-16.consumption",
+    "invoiceName": "c4-16",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 1000,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 8,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 16
+      },
+      "name": "c4-16",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "c4-32.consumption",
+    "invoiceName": "c4-32",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 2000,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 16,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 32
+      },
+      "name": "c4-32",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "c4-4.consumption",
+    "invoiceName": "c4-4",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 250,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 2,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 4
+      },
+      "name": "c4-4",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
+   },
+   {
+    "planCode": "c4-8.consumption",
+    "invoiceName": "c4-8",
+    "addonFamilies": [
+     {
+      "name": "license",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.windows-vcore-license.hour.consumption"
+      ],
+      "default": null
+     },
+     {
+      "name": "local-storage",
+      "exclusive": false,
+      "mandatory": false,
+      "addons": [
+       "instance.local-storage-gen4-gb.hour.consumption"
+      ],
+      "default": null
+     }
+    ],
+    "product": "publiccloud-instance",
+    "pricingType": "consumption",
+    "consumptionConfiguration": {
+     "billingStrategy": "ping",
+     "prorataUnit": "second",
+     "pingEndPolicy": "prorata"
+    },
+    "pricings": [
+     {
+      "phase": 0,
+      "capacities": [
+       "consumption"
+      ],
+      "commitment": 0,
+      "description": "hourly prices",
+      "interval": 1,
+      "intervalUnit": "hour",
+      "quantity": {
+       "min": 1,
+       "max": null
+      },
+      "repeat": {
+       "min": 1,
+       "max": null
+      },
+      "price": 0,
+      "formattedPrice": "$0.00 USD",
+      "tax": 0,
+      "mode": "default",
+      "strategy": "tiered",
+      "mustBeCompleted": false,
+      "type": "consumption",
+      "promotions": [],
+      "engagementConfiguration": null
+     }
+    ],
+    "configurations": [],
+    "family": null,
+    "blobs": {
+     "technical": {
+      "bandwidth": {
+       "guaranteed": false,
+       "level": 500,
+       "unlimited": false
+      },
+      "cpu": {
+       "cores": 4,
+       "frequency": 3,
+       "model": "vCore",
+       "type": "vCore"
+      },
+      "memory": {
+       "size": 8
+      },
+      "name": "c4-8",
+      "os": {
+       "family": "linux"
+      },
+      "storage": {
+       "disks": [
+        {
+         "capacity": 50,
+         "number": 1,
+         "technology": "NVMe"
+        }
+       ],
+       "raid": "local"
+      },
+      "vrack": {
+       "guaranteed": false,
+       "level": 4000,
+       "unlimited": false
+      }
+     }
+    }
    }
   ]
  },
