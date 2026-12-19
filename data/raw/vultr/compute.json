@@ -533,6 +533,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -648,7 +649,6 @@
     "sao",
     "mel",
     "bom",
-    "jnb",
     "tlv",
     "blr",
     "del",
@@ -872,7 +872,6 @@
    "type": "vhf",
    "locations": [
     "ewr",
-    "ord",
     "dfw",
     "sea",
     "lax",
@@ -894,7 +893,6 @@
     "sao",
     "mel",
     "bom",
-    "jnb",
     "tlv",
     "blr",
     "del",
@@ -935,6 +933,7 @@
     "dfw",
     "sea",
     "lax",
+    "atl",
     "ams",
     "lhr",
     "sjc",
@@ -1095,7 +1094,6 @@
     "mad",
     "icn",
     "mex",
-    "bom",
     "blr",
     "del",
     "man"
@@ -1179,7 +1177,6 @@
     "nrt",
     "waw",
     "mad",
-    "mxp",
     "icn",
     "mia",
     "sgp",
@@ -1535,7 +1532,6 @@
    "invoice_type": "monthly",
    "type": "vhp",
    "locations": [
-    "ewr",
     "ord",
     "dfw",
     "sea",
@@ -1597,6 +1593,7 @@
    "type": "vhp",
    "locations": [
     "ord",
+    "dfw",
     "sea",
     "lax",
     "ams",
@@ -5310,7 +5307,6 @@
     "waw",
     "mad",
     "icn",
-    "mia",
     "sto",
     "mex",
     "sao",
@@ -6173,7 +6169,6 @@
     "ord",
     "sea",
     "atl",
-    "ams",
     "lhr",
     "nrt",
     "mxp"
@@ -6331,7 +6326,6 @@
     "ewr",
     "ord",
     "atl",
-    "ams",
     "nrt"
    ],
    "cpu_vendor": "AMD",
@@ -7000,7 +6994,6 @@
    "locations": [
     "ord",
     "sea",
-    "atl",
     "fra"
    ],
    "cpu_vendor": "AMD",
@@ -7030,7 +7023,6 @@
    "locations": [
     "ord",
     "sea",
-    "atl",
     "fra"
    ],
    "cpu_vendor": "AMD",
@@ -7060,7 +7052,6 @@
    "locations": [
     "ord",
     "sea",
-    "atl",
     "fra"
    ],
    "cpu_vendor": "AMD",
@@ -7089,8 +7080,7 @@
    "type": "vx1",
    "locations": [
     "ord",
-    "sea",
-    "atl"
+    "sea"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -7118,8 +7108,7 @@
    "type": "vx1",
    "locations": [
     "ord",
-    "sea",
-    "atl"
+    "sea"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -7147,8 +7136,7 @@
    "type": "vx1",
    "locations": [
     "ord",
-    "sea",
-    "atl"
+    "sea"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
