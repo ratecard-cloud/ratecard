@@ -11,7 +11,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -46,7 +45,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -81,11 +79,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -185,7 +181,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -220,11 +215,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -366,7 +359,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -485,11 +477,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -715,7 +705,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -834,11 +823,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -1190,11 +1177,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -1225,7 +1210,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1379,7 +1363,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1441,7 +1424,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -1518,11 +1500,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -1714,7 +1694,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1784,7 +1763,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1931,7 +1909,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2126,9 +2103,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel",
@@ -2196,9 +2173,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel 2x SSD",
@@ -2350,11 +2327,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -2385,7 +2360,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2413,7 +2387,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2567,7 +2540,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2678,9 +2650,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose - Premium Intel 5.5x SSD",
@@ -2791,7 +2763,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2895,7 +2866,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
@@ -3014,9 +2984,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized",
@@ -3043,7 +3013,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3070,9 +3039,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -3140,9 +3109,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized 3x SSD",
@@ -3252,11 +3221,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -3489,9 +3456,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -3560,7 +3527,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3588,7 +3554,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3776,9 +3741,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized",
@@ -3805,7 +3770,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3833,7 +3797,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3945,7 +3908,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4014,9 +3976,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized 1.5x SSD",
@@ -4210,9 +4172,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel",
@@ -4238,9 +4200,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel 2x SSD",
@@ -4350,9 +4312,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "CPU Optimized - Premium Intel 5x SSD",
@@ -4379,7 +4341,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4448,11 +4409,9 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo3",
     "sgp1",
     "syd1",
@@ -4483,7 +4442,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4511,7 +4469,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4665,7 +4622,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4734,9 +4690,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose - Premium Intel 5.5x SSD",
@@ -4847,7 +4803,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4909,9 +4864,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized",
@@ -4938,7 +4893,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5007,9 +4961,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -5077,9 +5031,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized 3x SSD",
@@ -5147,9 +5101,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -5176,7 +5130,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5204,7 +5157,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5231,9 +5183,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized",
@@ -5260,7 +5212,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5288,7 +5239,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5442,7 +5392,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5469,9 +5418,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized 1.5x SSD",
@@ -5497,9 +5446,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel",
@@ -5609,9 +5558,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel 2x SSD",
@@ -5679,9 +5628,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "CPU Optimized - Premium Intel 5x SSD",
@@ -5708,7 +5657,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5736,7 +5684,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5764,7 +5711,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5792,7 +5738,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5903,9 +5848,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose - Premium Intel 5.5x SSD",
@@ -5974,7 +5919,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6001,9 +5945,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized",
@@ -6030,7 +5974,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6141,9 +6084,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -6211,9 +6154,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Memory-Optimized 3x SSD",
@@ -6239,9 +6182,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Intel",
@@ -6268,7 +6211,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6296,7 +6238,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6323,9 +6264,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized",
@@ -6352,7 +6293,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6380,7 +6320,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6534,7 +6473,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6561,9 +6499,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "Premium Storage-Optimized 1.5x SSD",
@@ -6619,9 +6557,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel",
@@ -6773,9 +6711,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose — Premium Intel 2x SSD",
@@ -6801,9 +6739,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "CPU Optimized - Premium Intel 5x SSD",
@@ -6830,7 +6768,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6858,7 +6795,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6886,7 +6822,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6998,7 +6933,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -7067,9 +7001,9 @@
    "regions": [
     "nyc1",
     "nyc2",
-    "nyc3",
     "sfo2",
-    "sfo3"
+    "sfo3",
+    "tor1"
    ],
    "available": true,
    "description": "General Purpose - Premium Intel 5.5x SSD",
@@ -7096,7 +7030,6 @@
     "blr1",
     "lon1",
     "nyc1",
-    "nyc3",
     "sfo2"
    ],
    "available": true,
