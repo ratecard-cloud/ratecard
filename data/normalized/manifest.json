@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T13:11:54.317Z",
- "duration_ms": 112222,
- "compute_records": 637,
+ "generated_at": "2026-12-22T12:48:24.548Z",
+ "duration_ms": 74912,
+ "compute_records": 651,
  "egress_records": 43,
  "storage_records": 32,
  "ipv4_records": 32,
@@ -11,47 +11,47 @@
   "aws": {
    "state": "ok",
    "records": 124,
-   "ms": 17851
+   "ms": 20889
   },
   "azure": {
    "state": "ok",
    "records": 44,
-   "ms": 6986
+   "ms": 13291
   },
   "gcp": {
    "state": "ok",
    "records": 40,
-   "ms": 6331
+   "ms": 7297
   },
   "oci": {
    "state": "ok",
    "records": 32,
-   "ms": 1738
+   "ms": 1494
   },
   "hetzner": {
    "state": "ok",
    "records": 38,
-   "ms": 945
+   "ms": 750
   },
   "digitalocean": {
    "state": "ok",
-   "records": 162,
-   "ms": 978
+   "records": 171,
+   "ms": 680
   },
   "linode": {
    "state": "ok",
    "records": 96,
-   "ms": 198
+   "ms": 193
   },
   "vultr": {
    "state": "ok",
-   "records": 93,
-   "ms": 791
+   "records": 98,
+   "ms": 610
   },
   "ovh": {
    "state": "ok",
    "records": 8,
-   "ms": 1340
+   "ms": 1237
   }
  }
 }

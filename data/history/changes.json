@@ -26621,5 +26621,117 @@
   "region": "us-west",
   "sku": "vhf-8c-32gb",
   "monthly": 192
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-2vcpu-4gb",
+  "monthly": 24
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-2vcpu-4gb-amd",
+  "monthly": 28
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-2vcpu-8gb-amd",
+  "monthly": 42
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-4vcpu-16gb-amd",
+  "monthly": 84
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-4vcpu-8gb",
+  "monthly": 48
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-4vcpu-8gb-amd",
+  "monthly": 56
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-8vcpu-16gb",
+  "monthly": 96
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-8vcpu-16gb-amd",
+  "monthly": 112
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "eu-central",
+  "sku": "s-8vcpu-32gb-amd",
+  "monthly": 168
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "ap-southeast",
+  "sku": "vhf-8c-32gb",
+  "monthly": 192
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "vc2-16c-64gb",
+  "monthly": 320
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-c-16c-32gb-300s-amd",
+  "monthly": 320
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-c-16c-32gb-500s-amd",
+  "monthly": 360
+ },
+ {
+  "date": "2026-12-22",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "voc-g-16c-64gb-320s-amd",
+  "monthly": 480
  }
 ]
