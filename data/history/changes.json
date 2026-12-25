@@ -26861,5 +26861,29 @@
   "region": "eu-central",
   "sku": "vc2-16c-64gb",
   "monthly": 320
+ },
+ {
+  "date": "2026-12-25",
+  "type": "sku_removed",
+  "provider": "vultr",
+  "region": "ap-southeast",
+  "sku": "vhf-8c-32gb",
+  "monthly": 192
+ },
+ {
+  "date": "2026-12-25",
+  "type": "sku_removed",
+  "provider": "vultr",
+  "region": "eu-central",
+  "sku": "vc2-16c-64gb",
+  "monthly": 320
+ },
+ {
+  "date": "2026-12-25",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "us-east",
+  "sku": "vhp-4c-8gb-amd",
+  "monthly": 48
  }
 ]
