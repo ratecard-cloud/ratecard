@@ -17,7 +17,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -52,7 +51,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -193,7 +191,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -376,7 +373,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -727,7 +723,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -1233,6 +1228,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1386,6 +1382,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1454,7 +1451,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -1722,6 +1718,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1791,6 +1788,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -1938,6 +1936,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2132,6 +2131,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -2200,6 +2200,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -2387,6 +2388,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2414,6 +2416,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2567,6 +2570,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2677,6 +2681,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -2788,6 +2793,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -2898,7 +2904,6 @@
     "nyc2",
     "nyc3",
     "sfo2",
-    "sfo3",
     "sgp1",
     "syd1",
     "tor1"
@@ -3011,6 +3016,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -3038,6 +3044,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3064,6 +3071,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -3132,6 +3140,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -3480,6 +3489,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -3549,6 +3559,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3576,6 +3587,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3764,6 +3776,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -3791,6 +3804,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3818,6 +3832,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3929,6 +3944,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -3997,6 +4013,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4191,6 +4208,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4217,6 +4235,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4327,6 +4346,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4354,6 +4374,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4457,6 +4478,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4484,6 +4506,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4637,6 +4660,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4705,6 +4729,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4816,6 +4841,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4878,6 +4904,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -4905,6 +4932,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -4933,7 +4961,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -4973,6 +5000,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5001,7 +5029,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5041,6 +5068,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5069,7 +5097,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5109,6 +5136,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5136,6 +5164,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5163,6 +5192,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5189,6 +5219,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5216,6 +5247,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5243,6 +5275,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5271,7 +5304,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5313,7 +5345,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5355,7 +5386,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5396,6 +5426,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5422,6 +5453,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5448,6 +5480,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5476,7 +5509,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5518,7 +5550,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5558,6 +5589,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5586,7 +5618,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5626,6 +5657,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5653,6 +5685,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5680,6 +5713,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5707,6 +5741,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5734,6 +5769,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5762,7 +5798,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5804,7 +5839,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5844,6 +5878,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5872,7 +5907,6 @@
     "mem1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -5913,6 +5947,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5939,6 +5974,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -5966,6 +6002,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -5993,7 +6030,6 @@
     "atl1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6034,7 +6070,6 @@
     "atl1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6074,6 +6109,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6101,7 +6137,6 @@
     "atl1",
     "mkc1",
     "nyc2",
-    "ric1",
     "sfo3"
    ],
    "available": true,
@@ -6141,6 +6176,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6167,6 +6203,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6194,6 +6231,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6221,6 +6259,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6247,6 +6286,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6274,6 +6314,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6301,6 +6342,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6448,6 +6490,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6474,6 +6517,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6497,7 +6541,9 @@
    "transfer": 10,
    "price_monthly": 565.44,
    "price_hourly": 0.76,
-   "regions": [],
+   "regions": [
+    "tor1"
+   ],
    "available": true,
    "description": "RTX 4000 Ada GPU Droplet - 1X",
    "networking_throughput": 10000,
@@ -6530,6 +6576,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6676,6 +6723,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6702,6 +6750,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6729,6 +6778,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6756,6 +6806,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6783,6 +6834,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6894,6 +6946,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
@@ -6962,6 +7015,7 @@
    "regions": [
     "nyc1",
     "nyc2",
+    "nyc3",
     "sfo3"
    ],
    "available": true,
@@ -6989,6 +7043,7 @@
     "blr1",
     "lon1",
     "nyc1",
+    "nyc3",
     "sfo2"
    ],
    "available": true,
