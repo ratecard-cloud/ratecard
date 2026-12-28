@@ -26965,5 +26965,45 @@
   "region": "eu-central",
   "sku": "voc-g-16c-64gb-320s-amd",
   "monthly": 480
+ },
+ {
+  "date": "2026-12-28",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-2vcpu-4gb",
+  "monthly": 24
+ },
+ {
+  "date": "2026-12-28",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-4vcpu-8gb",
+  "monthly": 48
+ },
+ {
+  "date": "2026-12-28",
+  "type": "sku_added",
+  "provider": "digitalocean",
+  "region": "us-west",
+  "sku": "s-8vcpu-16gb",
+  "monthly": 96
+ },
+ {
+  "date": "2026-12-28",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "ap-southeast",
+  "sku": "vhf-8c-32gb",
+  "monthly": 192
+ },
+ {
+  "date": "2026-12-28",
+  "type": "sku_added",
+  "provider": "vultr",
+  "region": "us-east",
+  "sku": "vhp-8c-16gb-amd",
+  "monthly": 96
  }
 ]

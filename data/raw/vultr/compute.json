@@ -122,6 +122,7 @@
     "blr",
     "del",
     "scl",
+    "itm",
     "man"
    ],
    "cpu_vendor": "Intel",
@@ -429,7 +430,6 @@
     "jnb",
     "tlv",
     "blr",
-    "del",
     "scl",
     "itm",
     "man"
@@ -1063,6 +1063,7 @@
     "mad",
     "icn",
     "mia",
+    "sgp",
     "sto",
     "mex",
     "mel",
@@ -1139,7 +1140,6 @@
    "locations": [
     "ewr",
     "dfw",
-    "sea",
     "lax",
     "lhr",
     "sjc",
@@ -1489,6 +1489,7 @@
    "invoice_type": "monthly",
    "type": "vhp",
    "locations": [
+    "ewr",
     "ord",
     "dfw",
     "sea",
@@ -1550,6 +1551,7 @@
    "invoice_type": "monthly",
    "type": "vhp",
    "locations": [
+    "ewr",
     "ord",
     "dfw",
     "sea",
@@ -1692,6 +1694,7 @@
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -1700,6 +1703,7 @@
     "blr",
     "del",
     "scl",
+    "itm",
     "man"
    ],
    "cpu_vendor": "Intel",
@@ -1707,7 +1711,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 9,
+     "hourly_cost": 0.012,
+     "monthly_cost_preemptible": 9,
+     "hourly_cost_preemptible": 0.012
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -3220,6 +3231,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -3229,7 +3241,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -3348,6 +3359,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -3357,7 +3369,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -3733,6 +3744,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -3742,7 +3754,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -3806,9 +3817,11 @@
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -3825,7 +3838,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 960,
+     "hourly_cost": 1.315,
+     "monthly_cost_preemptible": 960,
+     "hourly_cost_preemptible": 1.315
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -3922,9 +3942,11 @@
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -3941,7 +3963,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 1440,
+     "hourly_cost": 1.973,
+     "monthly_cost_preemptible": 1440,
+     "hourly_cost_preemptible": 1.973
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -3967,10 +3996,10 @@
     "lhr",
     "sjc",
     "syd",
-    "yto",
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
@@ -4139,6 +4168,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -4148,7 +4178,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4266,6 +4295,7 @@
     "ewr",
     "ord",
     "dfw",
+    "lax",
     "ams",
     "lhr",
     "sjc",
@@ -4316,9 +4346,11 @@
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4335,7 +4367,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 1080,
+     "hourly_cost": 1.479,
+     "monthly_cost_preemptible": 1080,
+     "hourly_cost_preemptible": 1.479
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -4578,6 +4617,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -4587,7 +4627,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4651,9 +4690,11 @@
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4670,7 +4711,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 1920,
+     "hourly_cost": 2.63,
+     "monthly_cost_preemptible": 1920,
+     "hourly_cost_preemptible": 2.63
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -4814,6 +4862,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -4823,7 +4872,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4876,6 +4924,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -4885,7 +4934,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4949,9 +4997,11 @@
     "waw",
     "mad",
     "icn",
+    "mia",
     "sgp",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -4968,7 +5018,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 2347.5,
+     "hourly_cost": 3.216,
+     "monthly_cost_preemptible": 2347.5,
+     "hourly_cost_preemptible": 3.216
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -4989,6 +5046,7 @@
     "ewr",
     "ord",
     "dfw",
+    "sea",
     "lax",
     "atl",
     "ams",
@@ -4998,7 +5056,6 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -5240,6 +5297,7 @@
     "icn",
     "sto",
     "mex",
+    "sao",
     "mel",
     "hnl",
     "bom",
@@ -5256,7 +5314,14 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {},
+   "location_cost": {
+    "sao": {
+     "monthly_cost": 3000,
+     "hourly_cost": 4.11,
+     "monthly_cost_preemptible": 3000,
+     "hourly_cost_preemptible": 4.11
+    }
+   },
    "gpu_brand": "none"
   },
   {
@@ -5301,6 +5366,8 @@
    "type": "vdm",
    "locations": [
     "ewr",
+    "ord",
+    "atl",
     "lhr",
     "fra",
     "sjc",
@@ -5332,6 +5399,7 @@
    "type": "vdm",
    "locations": [
     "ewr",
+    "atl",
     "lhr",
     "fra",
     "sjc",
@@ -5984,8 +6052,10 @@
     "ord",
     "sea",
     "atl",
+    "ams",
     "lhr",
     "syd",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6051,7 +6121,9 @@
     "ord",
     "sea",
     "atl",
+    "ams",
     "lhr",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6113,7 +6185,6 @@
    "locations": [
     "ewr",
     "ord",
-    "sea",
     "atl",
     "ams",
     "nrt"
@@ -6145,7 +6216,6 @@
    "locations": [
     "ewr",
     "ord",
-    "sea",
     "atl"
    ],
    "cpu_vendor": "AMD",
@@ -6175,7 +6245,6 @@
    "locations": [
     "ewr",
     "ord",
-    "sea",
     "atl"
    ],
    "cpu_vendor": "AMD",
@@ -6205,7 +6274,9 @@
    "locations": [
     "ewr",
     "ord",
-    "atl"
+    "atl",
+    "ams",
+    "nrt"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "block_storage",
@@ -6576,6 +6647,7 @@
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6613,6 +6685,7 @@
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6644,11 +6717,13 @@
     "ord",
     "sea",
     "atl",
+    "ams",
     "lhr",
     "fra",
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6717,6 +6792,7 @@
     "ord",
     "sea",
     "atl",
+    "ams",
     "lhr",
     "fra",
     "sjc",
@@ -6821,7 +6897,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea",
     "atl",
@@ -6857,7 +6932,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea",
     "atl",
@@ -6893,7 +6967,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea"
    ],
@@ -6922,7 +6995,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea"
    ],
@@ -6951,7 +7023,6 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
     "ord",
     "sea"
    ],
@@ -6980,9 +7051,7 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
-    "ord",
-    "sea"
+    "ord"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -7009,9 +7078,7 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
-    "ord",
-    "sea"
+    "ord"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -7038,9 +7105,7 @@
    "invoice_type": "hourly",
    "type": "vx1",
    "locations": [
-    "ewr",
-    "ord",
-    "sea"
+    "ord"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
@@ -7066,9 +7131,7 @@
    "hourly_cost_preemptible": 1.806,
    "invoice_type": "hourly",
    "type": "vx1",
-   "locations": [
-    "ewr"
-   ],
+   "locations": [],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
    "vcpu_type": "thread",
@@ -7093,9 +7156,7 @@
    "hourly_cost_preemptible": 2.446,
    "invoice_type": "hourly",
    "type": "vx1",
-   "locations": [
-    "ewr"
-   ],
+   "locations": [],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
    "vcpu_type": "thread",
@@ -7120,9 +7181,7 @@
    "hourly_cost_preemptible": 3.086,
    "invoice_type": "hourly",
    "type": "vx1",
-   "locations": [
-    "ewr"
-   ],
+   "locations": [],
    "cpu_vendor": "AMD",
    "storage_type": "local_and_block_storage",
    "vcpu_type": "thread",
