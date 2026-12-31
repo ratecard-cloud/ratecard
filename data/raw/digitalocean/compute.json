@@ -81,7 +81,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -117,13 +116,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -152,13 +151,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -219,7 +218,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -255,13 +253,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -290,13 +288,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -483,7 +481,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -519,13 +516,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -680,13 +677,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -831,7 +828,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -867,13 +863,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -944,13 +940,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -1186,7 +1182,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -1218,7 +1213,6 @@
    "price_hourly": 0.0625,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -1373,7 +1367,6 @@
    "price_hourly": 0.06994,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -1406,13 +1399,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -1515,7 +1508,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -1551,13 +1543,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -1708,7 +1700,6 @@
    "price_hourly": 0.09226,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -1779,7 +1770,6 @@
    "price_hourly": 0.09375,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -1812,13 +1802,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -1927,7 +1917,6 @@
    "price_hourly": 0.10119,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -2345,7 +2334,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -2377,7 +2365,6 @@
    "price_hourly": 0.125,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -2406,7 +2393,6 @@
    "price_hourly": 0.125,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -2561,7 +2547,6 @@
    "price_hourly": 0.13482,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -2784,7 +2769,6 @@
    "price_hourly": 0.13988,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -2859,13 +2843,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -3035,7 +3019,6 @@
    "price_hourly": 0.15476,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -3243,7 +3226,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -3279,13 +3261,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -3546,7 +3528,6 @@
    "price_hourly": 0.18452,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -3575,7 +3556,6 @@
    "price_hourly": 0.1875,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -3692,13 +3672,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -3791,7 +3771,6 @@
    "price_hourly": 0.19494,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -3820,7 +3799,6 @@
    "price_hourly": 0.19494,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -3933,7 +3911,6 @@
    "price_hourly": 0.20238,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4360,7 +4337,6 @@
    "price_hourly": 0.24256,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4432,7 +4408,6 @@
    "regions": [
     "ams3",
     "blr1",
-    "fra1",
     "lon1",
     "nyc1",
     "nyc3",
@@ -4464,7 +4439,6 @@
    "price_hourly": 0.25,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4493,7 +4467,6 @@
    "price_hourly": 0.25,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4648,7 +4621,6 @@
    "price_hourly": 0.26935,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4829,7 +4801,6 @@
    "price_hourly": 0.27976,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -4862,13 +4833,13 @@
     "fra1",
     "mkc1",
     "nyc1",
+    "nyc2",
     "nyc3",
     "ric1",
     "sfo2",
     "sfo3",
     "sgp1",
-    "syd1",
-    "tor1"
+    "syd1"
    ],
    "available": true,
    "description": "Basic Intel",
@@ -4919,7 +4890,6 @@
    "price_hourly": 0.30952,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5152,7 +5122,6 @@
    "price_hourly": 0.36905,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5181,7 +5150,6 @@
    "price_hourly": 0.375,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5236,7 +5204,6 @@
    "price_hourly": 0.38988,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5265,7 +5232,6 @@
    "price_hourly": 0.38988,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5420,7 +5386,6 @@
    "price_hourly": 0.40476,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5679,7 +5644,6 @@
    "price_hourly": 0.48512,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5708,7 +5672,6 @@
    "price_hourly": 0.5,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5737,7 +5700,6 @@
    "price_hourly": 0.5,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5766,7 +5728,6 @@
    "price_hourly": 0.53869,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -5947,7 +5908,6 @@
    "price_hourly": 0.55952,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6002,7 +5962,6 @@
    "price_hourly": 0.61905,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6235,7 +6194,6 @@
    "price_hourly": 0.7381,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6264,7 +6222,6 @@
    "price_hourly": 0.75,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6319,7 +6276,6 @@
    "price_hourly": 0.77976,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6348,7 +6304,6 @@
    "price_hourly": 0.77976,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6500,7 +6455,6 @@
    "price_hourly": 0.80952,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6553,7 +6507,9 @@
    "transfer": 10,
    "price_monthly": 565.44,
    "price_hourly": 0.76,
-   "regions": [],
+   "regions": [
+    "tor1"
+   ],
    "available": true,
    "description": "RTX 4000 Ada GPU Droplet - 1X",
    "networking_throughput": 10000,
@@ -6611,6 +6567,7 @@
    "price_hourly": 0.84005,
    "regions": [
     "atl1",
+    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6651,6 +6608,7 @@
    "price_hourly": 0.8428,
    "regions": [
     "atl1",
+    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6691,6 +6649,7 @@
    "price_hourly": 0.84691,
    "regions": [
     "atl1",
+    "mem1",
     "mkc1",
     "nyc2",
     "sfo3"
@@ -6783,7 +6742,6 @@
    "price_hourly": 0.97024,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6812,7 +6770,6 @@
    "price_hourly": 1,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6841,7 +6798,6 @@
    "price_hourly": 1,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -6954,7 +6910,6 @@
    "price_hourly": 1.07738,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",
@@ -7051,7 +7006,6 @@
    "price_hourly": 1.11905,
    "regions": [
     "blr1",
-    "lon1",
     "nyc1",
     "nyc3",
     "sfo2",

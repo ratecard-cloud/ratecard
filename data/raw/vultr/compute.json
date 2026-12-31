@@ -534,6 +534,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -581,10 +582,10 @@
     "ord",
     "dfw",
     "sea",
-    "lax",
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "cdg",
@@ -600,6 +601,7 @@
     "bom",
     "jnb",
     "tlv",
+    "blr",
     "scl",
     "itm",
     "man"
@@ -882,6 +884,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -941,6 +944,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -956,7 +960,6 @@
     "sao",
     "mel",
     "bom",
-    "jnb",
     "tlv",
     "blr",
     "del",
@@ -1012,7 +1015,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "bom",
     "tlv",
@@ -1025,14 +1027,7 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 216,
-     "hourly_cost": 0.296,
-     "monthly_cost_preemptible": 216,
-     "hourly_cost_preemptible": 0.296
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -1107,10 +1102,10 @@
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
+    "mia",
     "mex",
     "bom",
     "blr",
@@ -1142,14 +1137,12 @@
    "locations": [
     "ewr",
     "dfw",
-    "sea",
     "lax",
     "lhr",
     "sjc",
     "syd",
     "yto",
     "cdg",
-    "nrt",
     "waw",
     "mad",
     "icn",
@@ -1187,6 +1180,7 @@
     "dfw",
     "sea",
     "lax",
+    "atl",
     "ams",
     "lhr",
     "fra",
@@ -1695,7 +1689,6 @@
     "sgp",
     "sto",
     "mex",
-    "sao",
     "mel",
     "hnl",
     "bom",
@@ -1712,14 +1705,7 @@
    "vcpu_type": "thread",
    "deploy_ondemand": true,
    "deploy_preemptible": false,
-   "location_cost": {
-    "sao": {
-     "monthly_cost": 9,
-     "hourly_cost": 0.012,
-     "monthly_cost_preemptible": 9,
-     "hourly_cost_preemptible": 0.012
-    }
-   },
+   "location_cost": {},
    "gpu_brand": "none"
   },
   {
@@ -3699,6 +3685,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -3717,6 +3704,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -3838,6 +3826,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -3962,6 +3951,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -4004,7 +3994,6 @@
     "lhr",
     "sjc",
     "syd",
-    "yto",
     "waw",
     "mad",
     "icn",
@@ -4311,7 +4300,6 @@
     "waw",
     "mad",
     "icn",
-    "sto",
     "mex",
     "mel",
     "hnl",
@@ -4367,6 +4355,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -4408,6 +4397,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -4426,6 +4416,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -4574,6 +4565,7 @@
     "syd",
     "yto",
     "cdg",
+    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4711,6 +4703,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -4758,6 +4751,7 @@
     "syd",
     "yto",
     "cdg",
+    "nrt",
     "waw",
     "mad",
     "icn",
@@ -4815,6 +4809,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -4833,6 +4828,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5016,6 +5012,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5119,6 +5116,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -5137,6 +5135,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5178,6 +5177,7 @@
     "atl",
     "ams",
     "lhr",
+    "fra",
     "sjc",
     "syd",
     "yto",
@@ -5196,6 +5196,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5252,6 +5253,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5308,6 +5310,7 @@
     "jnb",
     "tlv",
     "blr",
+    "itm",
     "man",
     "cmh",
     "mci"
@@ -5369,7 +5372,6 @@
    "type": "vdm",
    "locations": [
     "ewr",
-    "ord",
     "atl",
     "lhr",
     "fra",
@@ -5401,7 +5403,6 @@
    "invoice_type": "hourly",
    "type": "vdm",
    "locations": [
-    "ewr",
     "lhr",
     "fra",
     "sjc",
@@ -5431,7 +5432,9 @@
    "hourly_cost_preemptible": 2.397,
    "invoice_type": "hourly",
    "type": "vdm",
-   "locations": [],
+   "locations": [
+    "ewr"
+   ],
    "cpu_vendor": "Intel",
    "storage_type": "local_storage",
    "vcpu_type": "thread",
@@ -5949,7 +5952,6 @@
     "ord",
     "sea",
     "atl",
-    "ams",
     "lhr",
     "syd",
     "nrt",
@@ -6019,7 +6021,6 @@
     "ord",
     "sea",
     "atl",
-    "ams",
     "lhr",
     "syd",
     "nrt",
@@ -6088,7 +6089,6 @@
     "ord",
     "sea",
     "atl",
-    "ams",
     "lhr",
     "nrt",
     "mxp"
@@ -6186,7 +6186,6 @@
     "ewr",
     "ord",
     "atl",
-    "ams",
     "nrt"
    ],
    "cpu_vendor": "AMD",
@@ -6332,8 +6331,7 @@
    "type": "vx1",
    "locations": [
     "ewr",
-    "ord",
-    "atl"
+    "ord"
    ],
    "cpu_vendor": "AMD",
    "storage_type": "block_storage",
@@ -6754,12 +6752,12 @@
     "ord",
     "sea",
     "atl",
-    "ams",
     "lhr",
     "fra",
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6796,6 +6794,7 @@
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
@@ -6832,6 +6831,7 @@
     "sjc",
     "syd",
     "cdg",
+    "nrt",
     "mxp"
    ],
    "cpu_vendor": "AMD",
